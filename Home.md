@@ -1,0 +1,1 @@
+AudioShortcut creates a pin-able shortcut that will switch the default playback device. This program uses [NirCmd](http://www.nirsoft.net/utils/nircmd.html) to switch devices. This program does not run in the background and only runs when it's is executed.
