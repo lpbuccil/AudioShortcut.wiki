@@ -4,4 +4,4 @@ This program works by downloading and unpacking NirCmd then creating a batch fil
 
 When pinned to your taskbar, the shortcut will look like so ![Example of AudioShortcut](https://github.com/lpbuccil/AudioShortcut/blob/master/Pictures/Taskbar.png)
 
-![](https://github.com/lpbuccil/AudioShortcut/blob/master/Pictures/Application.png)
+![Example of AudioShortcut 1](https://github.com/lpbuccil/AudioShortcut/blob/master/Pictures/Application.png)
